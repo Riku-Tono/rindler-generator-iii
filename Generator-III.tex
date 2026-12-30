@@ -1,0 +1,459 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=27mm,top=26mm,bottom=26mm,headheight=14pt]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathrsfs}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{173D58}
+\definecolor{sea}{HTML}{006566}
+\usepackage[unicode,colorlinks=true,linkcolor=ink,citecolor=sea,urlcolor=sea]{hyperref}
+\hypersetup{pdftitle={Geometric Modular Action on Cut Families from a Single Dilation Factor},
+ pdfsubject={Generator III. Preprint},pdfauthor={}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{ink}\textsc{Generator III}}
+\fancyhead[R]{\small\color{ink}Geometric modular action on cut families}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\widowpenalty=6000
+\clubpenalty=6000
+\allowdisplaybreaks[1]
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\A}{\mathcal A}
+\newcommand{\N}{\mathcal N}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\DD}{\mathcal D}
+\newcommand{\FF}{\mathscr F}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\M}{\mathrm M}
+\newcommand{\GM}{\mathrm{GM}}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\DeclareMathOperator{\Ad}{Ad}
+\DeclareMathOperator{\Dom}{Dom}
+\DeclareMathOperator{\med}{med}
+\newcommand{\ip}[2]{\langle #1,#2\rangle}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\newcommand{\sLim}{\operatorname*{s-lim}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\color{sea}\textsc{Generator III}\quad $\cdot$ \quad\textsc{Preprint}}\par
+\vspace{9pt}
+{\LARGE\bfseries\color{ink} Geometric Modular Action on Cut Families\\[3pt]
+from a Single Dilation Factor\par}
+\end{center}
+
+\begin{abstract}
+We give a criterion for the modular groups of an ordered family of von Neumann algebras to act affinely on its labels. Suppose the algebras decrease with the label and share a cyclic separating vector. If the modular dilation of factor $1/2$ about $-g$ carries the algebra at $B$ to the one at $(B-g)/2$ for every $g,B\geq0$, then every positive dilation factor acts geometrically about every center, including on incomparable cuts. Any fixed factor in $(0,1)$ suffices. We construct translations by a locally uniform strong limit of modular products. A sharp Schwarz--Pick estimate promotes the resulting isometric semigroup to a unitary group with positive generator. This yields half-sided modular inclusions and an additive representation of the label space without initial regularity or faithfulness assumptions on the labeling.
+\end{abstract}
+
+\section{The midpoint criterion}
+
+A cut of a null plane can be specified by the height of its boundary at each transverse position. Increasing the height shrinks the region above the cut. When the modular group at a cut $A$ acts geometrically, it multiplies the height difference $B-A$ by a positive number $r$. How much of this action determines the rest? Iterating a single dilation about one center gives only a discrete set of factors. We show that varying the center supplies the missing information.
+
+Let $E$ be an ordered real vector space with generating cone $E_+$, so $E=E_+-E_+$. Let $(\A_A)_{A\in E}$ be von Neumann algebras on a Hilbert space $\HH$ with a common cyclic separating unit vector $\Omega$. Assume
+\[
+ A\le B\quad\Longrightarrow\quad\A_B\subseteq\A_A .
+\]
+Write $\Delta_A$ for the modular operator of $(\A_A,\Omega)$ and set
+\[
+ K_A=-\frac{1}{2\pi}\log\Delta_A,\qquad
+ M_A(r)=e^{\ii(\log r)K_A},\qquad \Ad V(X)=VXV^* .
+\]
+Throughout, inner products are linear in the second argument. We call $A$ a cut even when $E$ is an abstract ordered space.
+
+\begin{theorem}[Reconstruction from one factor]\label{thm:main}
+For every fixed $0<\lambda<1$ the following three conditions are equivalent.
+\begin{align}
+ \Ad M_{-g}(1/2)(\A_B)&=\A_{(B-g)/2}
+    &&(g,B\in E_+),\tag{M}\label{eq:M}\\
+ \Ad M_{-g}(\lambda)(\A_B)&=\A_{\lambda B-(1-\lambda)g}
+    &&(g,B\in E_+),\tag{$\M_\lambda$}\label{eq:Ml}\\
+ \Ad M_A(r)(\A_B)&=\A_{A+r(B-A)}
+    &&(A,B\in E,\ r>0).\tag{GM}\label{eq:GM}
+\end{align}
+Under these conditions there is a unique unitary representation $U$ of the additive group of $E$ satisfying
+\begin{equation}\label{eq:U}
+ \begin{aligned}
+ U(f)\Omega&=\Omega,\qquad \Ad U(f)(\A_A)=\A_{A+f},\\
+ M_A(r)U(f)M_A(r)^*&=U(rf),\qquad M_{A+f}(r)M_A(r)^*=U((1-r)f)
+ \end{aligned}
+\end{equation}
+for all $A,f\in E$ and $r>0$. Each $s\mapsto U(sf)=e^{\ii sG_f}$ is strongly continuous, with $G_f\ge0$ for $f\in E_+$. All $G_f$ strongly commute.
+\end{theorem}
+
+The midpoint equivalence $\boxed{\M\iff\GM}$ is the case $\lambda=1/2$. In \eqref{eq:Ml} the center and input vary independently. The theorem allows repeated algebras, nonseparable $\HH$ and label spaces with no specified topology. In particular, since $A+r(B-A)\ge B$ for $B\ge A$ and $r\ge1$, the theorem gives
+\begin{equation}\label{eq:HS}
+ \Ad M_A(r)(\A_B)\subseteq\A_B\qquad(A\le B,\ r\ge1).
+\end{equation}
+Thus half-sidedness even at the origin (the condition $\mathrm H_0$) is a consequence.
+
+Substitution gives both fixed factors from \eqref{eq:GM}. We prove \eqref{eq:Ml} $\Rightarrow$ \eqref{eq:GM} for arbitrary $\lambda$. Sections~3--4 extract an isometric semigroup along each positive ray. Section~5 establishes its rigidity, and Section~6 assembles the ray translations into $U$. Sections~7--8 treat function spaces and the scope of the test.
+
+\section{Prior results and the contribution of the criterion}
+
+\paragraph{The affine law.}
+Casini, Test\'e and Torroba use the transformation in \eqref{eq:GM} in their analysis of null cuts \cite[\S6, Eq.~(6.1)]{CTT}, with $r=e^{2\pi s}$. Their argument uses geometric input from conformal field theory and relations between regions and algebras. In the free scalar theory, Morinelli, Tanimoto and Wegener decompose the one-particle modular generator for a null cut into transverse fibers \cite[Prop.~3.11 and Thm.~4.3, Eq.~(19)]{MTW}. Their formula has the sign $K_A=K_0-G_A$ in our convention. Here the geometric assertion concerns the images of the specified algebras. It leaves the action on individual fields away from the null plane open.
+
+\paragraph{From an inclusion to translations.}
+For $N\subseteq M$ our orientation of half-sidedness is
+\[
+ \Delta_M^{\ii t}N\Delta_M^{-\ii t}\subseteq N\qquad(t\le0).
+\]
+The structure theorem of Wiesbrock \cite{W}, in the formulation of Araki and Zsid\'o \cite[Thm.~2.1, Eq.~(2.19)]{AZ}, starts from this whole half-line and produces the canonical positive translations of a pair. See also Longo's proof for standard subspaces \cite[Thm.~1, Eq.~(2.1)]{L}. The single modular time in \eqref{eq:Ml} is positive. A further issue for a family is to identify each canonical orbit with its prescribed labels and to compare different directions.
+
+Margaritis \cite[Thm.~3.17, Eq.~(6)]{Ma} treats a proper inclusion of standard subspaces $K\subsetneq H$. With $t(a)=\log(1+a)/(2\pi)$, the hypothesis is a functional identity for $F(a)=\Delta_H^{-\ii t(a)}\Delta_K^{\ii t(a)}$, namely $F(a)F(c)=F(a+c)$ whenever $a,c,a+c>-1$. The modular parameters there vary continuously. Our input is a family of algebra images at a fixed parameter. The group law will be a conclusion.
+
+\paragraph{Where the proof differs.}
+The product in Section~4 occurs in the wave operator of \cite[\S7, Step~4, after (7.12), see also (7.14)]{AZ}. The limit there is
+\[
+ \sLim_{u\to-\infty}\Delta_N^{-\ii u}\Delta_M^{\ii u}.
+\]
+Taking $u=-n\tau$ with $\tau=-\log\lambda/(2\pi)$ gives precisely our sequence for a ray pair. The proof in \cite[\S7, Step~2]{AZ} already uses half-sidedness. We establish convergence before obtaining half-sidedness, through an averaged estimate for regularized imaginary powers. Its starting point is the modular order inequality discussed in \cite[Thm.~3.1 and proof]{N2}.
+
+Borchers' commutation theorem \cite{B} relates positive translations to continuous modular covariance. Converse results of Brunetti, Guido and Longo \cite[Prop.~2.7]{BGL} and Davidson \cite[Thm.~3]{Da} use scaling for all modular times in deducing positivity. The strip extension and its multiplicativity are known \cite[Thm.~2.3 and Prop.~2.6]{N1}. Our additional step uses two values inside the strip to recover both surjectivity and continuous covariance from a single scaling relation. Our contribution is the fixed-factor criterion and its proof. We found no equivalent criterion in the works reviewed here.
+
+\section{Transport and continuity along a ray}
+
+Assume \eqref{eq:Ml}. Put
+\[
+ \tau=-\frac{\log\lambda}{2\pi},\qquad m_A=M_A(\lambda)=\Delta_A^{\ii\tau},
+ \qquad D=m_0 .
+\]
+Say that a unitary $V$ transports $X$ to $Y$ if it fixes $\Omega$ and $\Ad V(\A_X)=\A_Y$. It then carries the graph of the closed Tomita operator at $X$ onto the one at $Y$, by transport of its defining core. In particular $V\Delta_XV^*=\Delta_Y$. All transport arguments use equalities of algebras, allowing distinct labels to denote the same algebra.
+
+For $a,c\in E_+$ define
+\begin{equation}\label{eq:WL}
+ W_a=m_{-\lambda a/(1-\lambda)}^*D,\qquad
+ L_c=Dm_{-c/(1-\lambda)}^* .
+\end{equation}
+Then $W_a$ transports $X$ to $X+a$ for $X\ge0$. Indeed $D$ takes $X$ to $\lambda X$ and $m_{-\lambda a/(1-\lambda)}$ takes $X+a$ there. For $X\ge-c$, the operator $m_{-c/(1-\lambda)}$ takes $(X+c)/\lambda$ to $X$, so $L_c$ transports $X$ to $X+c$. We have yet to show that consistent choices of translations satisfy a group law.
+
+Fix $f\in E_+$ and put $\N_x=\A_{xf}$ for $x\in\R$. Through Section~4 the subscripts on $\Delta_x,m_x,W_x,L_x$ denote multiples of $f$, with nonnegative subscripts for $W$ and $L$.
+
+\begin{lemma}[Ray continuity]\label{lem:cont}
+For $a>0$ the operators $P_x(a)=(I+a\Delta_x)^{-1}$ decrease with $x$ and depend strongly continuously on $x$. The maps $x\mapsto m_x$ and $x\mapsto m_x^*$ are strongly continuous as well.
+\end{lemma}
+
+\begin{proof}
+Let $S_x$ be the closed Tomita operator for $\N_x$. If $y\ge x$ then $S_y\subseteq S_x$ by closure of their defining graphs. In
+\[
+ \ip{\xi}{(I-P_x(a))\xi}
+ =\min_{\eta\in\Dom S_x}\big(\norm{\xi-\eta}^2+a\norm{S_x\eta}^2\big)
+\]
+the minimum occurs at $\eta=P_x(a)\xi$, since $\norm{S_x\eta}=\norm{\Delta_x^{1/2}\eta}$. Restricting the minimization gives $0\le P_y(a)\le P_x(a)\le I$.
+
+Write $P_x=P_x(1)$. Monotonicity gives the strong limits $P_{x\pm}$ from either side. Indeed the square of a positive contraction is bounded by that contraction, so convergence of the quadratic forms makes the vectors Cauchy. Since
+\[
+ P_{x+1}\le P_{x\pm}\le P_{x-1},
+\]
+and $\Delta_{x\pm1}$ are injective, neither $0$ nor $1$ is an eigenvalue of $P_{x\pm}$. For $0<p<1$ put $\varphi(p)=((1-p)/p)^{\ii\tau}$. Then $m_x=\varphi(P_x)$, and $m_y$ has unitary one-sided limits $\varphi(P_{x\pm})$ as $y\to x^\pm$. To see this, multiply $\varphi$ by a continuous cutoff $\chi$ vanishing near the endpoints. Continuous functional calculus applies to $\chi\varphi$. The omitted part on $\xi$ has norm at most $\norm{(1-\chi)(P_y)\xi}$, whose limit can be made arbitrarily small by shrinking the endpoint neighborhoods. The same proof applies to $\overline\varphi$.
+
+Consequently $W_\epsilon$ and $W_\epsilon^*$ tend strongly to a unitary $W_*$ and its adjoint as $\epsilon\downarrow0$. For $x\ge0$, transport gives
+\[
+ W_\epsilon P_x W_\epsilon^*=P_{x+\epsilon},\qquad
+ W_\epsilon P_{x+}W_\epsilon^*=P_{(x+\epsilon)+}.
+\]
+The second right side lies between $P_{x+2\epsilon}$ and $P_{x+\epsilon}$. Both right sides thus tend to $P_{x+}$. The left sides converge to $W_*P_xW_*^*$ and $W_*P_{x+}W_*^*$, respectively. Unitarity gives $P_x=P_{x+}$. For $x>0$ use $W_\epsilon^*$ on $P_x,P_{x-}$ with $\epsilon<x$. The two images tend to $P_{x-}$, proving $P_x=P_{x-}$.
+
+Finally choose $c>0$ with $x+c>0$. The fixed $L_c$ translates a neighborhood of $x$ into the positive half-line. This proves continuity of $P_x$ everywhere. Now $P_x(a)=P_x(aI+(1-a)P_x)^{-1}$, and the cutoff argument proves the remaining assertions.
+\end{proof}
+
+\section{The modular product and the semigroup law}
+
+\begin{lemma}[Locally uniform strong limit]\label{lem:limit}
+For $t\ge0$ the sequence $T_{t,n}=m_t^nD^{-n}$ converges strongly to an isometry $T_t$, uniformly on compact $t$-intervals on each vector. The family $T_t$ is strongly continuous, fixes $\Omega$, and satisfies $DT_tD^*=T_{\lambda t}$.
+\end{lemma}
+
+\begin{proof}
+For $a,h>0$ let $E_x=P_x(a)-P_{x+h}(a)$. Since $0\le E_x^2\le E_x$, writing $\phi(x)=\ip{\eta}{P_x(a)\eta}$ gives
+\begin{equation}\label{eq:res}
+ \int_0^1\norm{E_x\eta}^2\,\dd x
+ \le \int_0^h\phi(x)\,\dd x-\int_1^{1+h}\phi(x)\,\dd x
+ \le h\norm{\eta}^2 .
+\end{equation}
+Cauchy--Schwarz bounds the integral of $\norm{E_x\eta}$ by $\sqrt h\,\norm{\eta}$ uniformly in $a$.
+
+On the plane slit along $(-\infty,0]$ use principal branches and take
+\[
+ g(z)=\frac{\sqrt z}{(1+\sqrt z)^2},\qquad
+ q(z)=g(z)\ \text{or}\ z^{\ii\tau}g(z).
+\]
+The bounds $|1+\sqrt z|^2\ge 1+|z|$ and $|z^{\ii\tau}|\le e^{\pi\tau}$ imply
+$|q(z)|\le C\min(|z|^{1/2},|z|^{-1/2})$. For $v>0$ the Cauchy formula along a keyhole contour gives
+\begin{equation}\label{eq:cut}
+ q(v)=\int_0^\infty k_q(b)\frac{1}{1+v/b}\frac{\dd b}{b},\qquad
+ k_q(b)=\frac{q(-b-\ii0)-q(-b+\ii0)}{2\pi\ii}.
+\end{equation}
+The outer and inner arcs contribute $O(R^{-1/2})$ and $O(\epsilon^{3/2})$ respectively. The upper lip runs toward zero, giving the indicated sign. Since $k_q\in L^1(\dd b/b)$ and $b\mapsto P_x(1/b)$ is norm continuous, the operator integral converges in norm and equals $q(\Delta_x)$ by the spectral theorem.
+
+The preceding averaged bound applies under this integral. The resolvents are jointly strongly continuous in $x,b$ by Lemma~\ref{lem:cont} and local norm continuity in $b$ uniform in $x$. Thus
+\[
+ \int_0^1\norm{(q(\Delta_{x+h})-q(\Delta_x))\eta}\,\dd x
+ \le \norm{k_q}_{L^1(\dd b/b)}\sqrt h\,\norm{\eta}.
+\]
+With $g_x=g(\Delta_x)$, expand $(m_{x+h}-m_x)g_x$ as
+$(m_{x+h}g_{x+h}-m_xg_x)-m_{x+h}(g_{x+h}-g_x)$. The two choices of $q$ give
+\begin{equation}\label{eq:average}
+ \int_0^1\norm{(m_{x+h}-m_x)g_x\eta}\,\dd x
+ \le C_\tau\sqrt h\,\norm{\eta}.
+\end{equation}
+
+To obtain a single dense test space for all $t$, take the vectorwise averages
+\[
+ Q_\delta\eta=\delta^{-1}\int_0^\delta W_x^*\eta\,\dd x
+ \qquad(0<\delta\le1).
+\]
+These contractions tend strongly to $I$ by Lemma~\ref{lem:cont}. For $x,h\ge0$ transport gives
+\[
+ (m_h-D)g_0W_x^*=W_x^*(m_{x+h}-m_x)g_x .
+\]
+Hence \eqref{eq:average} yields $\norm{(m_h-D)g_0Q_\delta}\le C_\tau\sqrt h/\delta$.
+
+Since $D^nm_tD^{-n}=m_{\lambda^n t}$, we have $T_{t,n+1}-T_{t,n}=T_{t,n}(m_{\lambda^nt}-D)D^*$. Hence
+\begin{equation}\label{eq:dense}
+ \norm{(T_{t,n+1}-T_{t,n})Dg_0Q_\delta\eta}\le C_\tau\delta^{-1}\sqrt R\,\lambda^{n/2}\norm{\eta}
+ \qquad(0\le t\le R).
+\end{equation}
+This summable estimate holds on a spanning set for a dense subspace since $Q_\delta\to I$ strongly and $g_0$ is self-adjoint and injective. Unitarity of $T_{t,n}$ extends the uniform Cauchy property to every vector. Local uniform convergence gives strong continuity of the limit. The remaining conclusions hold at finite $n$.
+\end{proof}
+
+\begin{lemma}[Transport and composition]\label{lem:semigroup}
+The operators $T_s$, $s\ge0$, form a semigroup with $T_0=I$. For $H_x=\overline{(\N_x)_{\rm sa}\Omega}$ they satisfy $T_sH_0\subseteq H_s\subseteq H_0$.
+\end{lemma}
+
+\begin{proof}
+As $m_s=W_sDW_s^*$, it carries $y\ge s$ to $s+\lambda(y-s)$. The unitaries
+\begin{equation}\label{eq:V}
+ V_{s,n}=T_{s,n}W_{\lambda^ns}
+\end{equation}
+thus transport every $x\ge0$ exactly to $x+s$. The successive labels are
+\[
+ x\ \longmapsto\ x+\lambda^ns\ \longmapsto\ \lambda^{-n}x+s
+ \ \longmapsto\ x+s .
+\]
+Since $W_{\lambda^ns}\to I$ strongly, $V_{s,n}\to T_s$ strongly. In particular $T_sH_0\subseteq H_s$, and reverse isotony gives the second inclusion. Passing to the limit in $V_{s,n}m_x=m_{x+s}V_{s,n}$ gives $T_sm_x=m_{x+s}T_s$, also for $x=0$. Intertwining the inverses follows by multiplying by the inverse unitaries on both sides. Thus for $s,t\ge0$
+\[
+ T_{s+t,n}-T_sT_{t,n}=m_{s+t}^n m_s^{-n}(T_{s,n}-T_s).
+\]
+The prefactor on the right is unitary. Taking strong limits proves the semigroup law, and $T_{0,n}=I$. The argument uses only the strong limits of the original sequences. Convergence of their adjoints will follow from the next lemma.
+\end{proof}
+
+\section{Rigidity of an isometric semigroup}
+
+A closed real subspace $H\subset\HH$ is standard if $H\cap\ii H=\{0\}$ and $H+\ii H$ is dense. Its Tomita operator $S$ sends $u+\ii v$ to $u-\ii v$ for $u,v\in H$. Write $S=J\Delta^{1/2}$.
+
+\begin{lemma}[One modular time]\label{lem:rigid}
+Let $(T_s)_{s\ge0}$ be a strongly continuous semigroup of complex linear isometries with $T_0=I$, preserving a standard real subspace in the sense $T_sH\subseteq H$. Suppose that for a fixed $\tau>0$, with $\lambda=e^{-2\pi\tau}$,
+\[
+ \Delta^{\ii\tau}T_s\Delta^{-\ii\tau}=T_{\lambda s}\qquad(s\ge0).
+\]
+Then there is a nonnegative self-adjoint $B$ with $T_s=e^{\ii sB}$. The group so obtained satisfies
+\begin{equation}\label{eq:cov}
+ \Delta^{\ii x}T_s\Delta^{-\ii x}=T_{e^{-2\pi x}s}\qquad(x,s\in\R).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+\emph{The modular strip.}
+We give the extension argument to specify the boundary values used below, cf.~\cite{N1}. Since $T_s$ preserves $H$, it preserves $\Dom S$ and commutes with $S$ there. Thus
+\[
+ \Delta^{1/2}T_s\xi=JT_sJ\Delta^{1/2}\xi\qquad(\xi\in\Dom\Delta^{1/2}).
+\]
+For $u,v$ of bounded spectral support for $\log\Delta$, the scalar function
+\[
+ \ip{\Delta^{-\ii\bar z}u}{T_s\Delta^{-\ii z}v}
+\]
+is entire and bounded on the strip $-1/2\le\Im z\le0$. On the upper and lower edges it gives the matrix elements, respectively, of
+\[
+ F_s(x)=\Delta^{\ii x}T_s\Delta^{-\ii x},\qquad
+ F_s(x-\ii/2)=\Delta^{\ii x}JT_sJ\Delta^{-\ii x}.
+\]
+For the lower edge apply the domain identity to $\Delta^{-1/2}\Delta^{-\ii x}v$. The three-lines theorem gives the bound $\norm{u}\norm{v}$. By density these forms define contractions $F_s(z)$ throughout the strip, weakly continuous on its closure and holomorphic inside. Local boundedness upgrades weak holomorphy to operator norm holomorphy.
+
+Each boundary value is an isometry. Hence weak convergence there is strong, by expanding $\norm{(F_s(z)-F_s(z'))v}^2$ at a boundary point $z'$. Products therefore have the expected boundary values. For real $x$, the identities
+\begin{equation}\label{eq:strip}
+ \begin{aligned}
+ F_{s+t}(z)&=F_s(z)F_t(z),\qquad F_s(z+\tau)=F_{\lambda s}(z),\\
+ F_s(z+x)&=\Delta^{\ii x}F_s(z)\Delta^{-\ii x}
+ \end{aligned}
+\end{equation}
+extend from the upper edge. Indeed each scalar difference is continuous up to that edge with value zero, so reflection and the identity theorem apply. For fixed interior $z$ the original matrix elements show $F_s(z)\to I$ weakly as $s\downarrow0$. Contractivity gives strong convergence. Thus each interior point gives a strongly continuous contraction semigroup.
+
+\emph{Two interior values.}
+Put $z_0=-\ii/4$ and $w=e^{-2\pi(z-z_0)}$. This maps the open strip biholomorphically to the right half-plane, sending $z_0,z_0+\tau$ to $1,\lambda$. Write $-B$ for the generator at $z_0$. It is closed and densely defined, and $I+B$ is onto by the semigroup resolvent formula
+\[
+ (I+B)^{-1}\xi=\int_0^\infty e^{-s}F_s(z_0)\xi\,\dd s.
+\]
+For $\xi\in\HH$ and $h>0$ put
+\[
+ p_h(w)=h^{-1}\ip{\xi}{(I-F_h(z))\xi},\qquad u_h(w)=\Re p_h(w)\ge0 .
+\]
+For $0<a\le b$, Schwarz--Pick on the right half-plane, applied to $p_h+\epsilon$ and then with $\epsilon\downarrow0$, gives
+\begin{equation}\label{eq:SP}
+ |p_h(b)-p_h(a)|\le\frac{b-a}{b+a}|p_h(b)+\overline{p_h(a)}|.
+\end{equation}
+First take $\xi\in\Dom B$ and put $c=\ip{\xi}{B\xi}$. By \eqref{eq:strip},
+$p_h(1)\to c$ and $p_h(\lambda)\to\lambda c$ as $h\downarrow0$. Hence
+\[
+ (1+\lambda)|c|\le |c+\lambda\bar c|\le(1+\lambda)|c|.
+\]
+Squaring gives $4\lambda(\Im c)^2\le0$, so $c$ is real and nonnegative. Polarization makes $B$ symmetric. For $\eta\in\Dom B^*$ solve $(I+B)\xi=(I+B^*)\eta$. Then $\xi-\eta\in\ker(I+B^*)=\{0\}$ by surjectivity. This proves $B=B^*\ge0$.
+
+\emph{All scales and the form domains.}
+Return to arbitrary $\xi\in\HH$. Squaring \eqref{eq:SP} and dropping the nonnegative net contribution of the imaginary difference gives the Harnack bound
+\[
+ |u_h(b)-u_h(a)|\le\frac{b-a}{b+a}\big(u_h(b)+u_h(a)\big),
+ \qquad \frac{u_h(b)}{b}\le\frac{u_h(a)}{a}.
+\]
+For $w=e^{-2\pi x}>0$ choose $k\in\mathbb Z$ with $\lambda^{k+1}\le w\le\lambda^k$. Then
+\begin{equation}\label{eq:squeeze}
+ \frac{u_h(\lambda^k)}{\lambda^k}
+ \le\frac{u_h(w)}{w}
+ \le\frac{u_h(\lambda^{k+1})}{\lambda^{k+1}} .
+\end{equation}
+Iteration of \eqref{eq:strip} in both directions gives
+$F_h(z_0+k\tau)=e^{-h\lambda^kB}$, using $s/\lambda$ for the inverse step. Also $F_h(z_0+x)=e^{-hB_x}$ by \eqref{eq:strip}, where $B_x=\Delta^{\ii x}B\Delta^{-\ii x}$.
+
+For a nonnegative self-adjoint $C$ denote its spectral measure on $\xi$ by $\mu^C_\xi$. Since $(1-e^{-ht})/h\uparrow t$ as $h\downarrow0$, both outside terms of \eqref{eq:squeeze} converge to $\int t\,\dd\mu^B_\xi(t)$ in $[0,\infty]$. The middle one converges to $w^{-1}\int t\,\dd\mu^{B_x}_\xi(t)$. Equality for every $\xi$ identifies the sets of finiteness, hence the two form domains. The closed forms of $B_x$ and $wB$ coincide there, giving $B_x=wB$ by uniqueness of the associated operator.
+
+\emph{Back to the boundary.}
+On the center line we now have $F_s(z)=e^{-swB}$. Both sides are holomorphic on the open strip, so they agree throughout. As $z\to0$ from inside, $w\to-\ii$. Strong boundary convergence on the left and bounded spectral convergence on the right give $T_s=e^{\ii sB}$. The relation for $B_x$ gives the claimed covariance for the full group.
+\end{proof}
+
+\section{From one ray to all cuts}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{thm:main}]
+\emph{Equality of algebras.}
+For the ray at hand, $H_0$ is standard and its modular operator is $\Delta_0$. Indeed it is the fixed space of the closed Tomita operator, by symmetrizing approximants in its defining graph. Lemma~\ref{lem:rigid} applies by Lemmas~\ref{lem:limit} and~\ref{lem:semigroup}. Since $T_s$ is now unitary, the unitaries in \eqref{eq:V} satisfy
+$\norm{(V_{s,n}^*-T_s^*)\xi}=\norm{\xi-V_{s,n}T_s^*\xi}\to0$.
+For $X\in\N_0$, the strong limit of $V_{s,n}XV_{s,n}^*$ lies in $\N_s$. For $Y\in\N_s$, the limit of $V_{s,n}^*YV_{s,n}$ lies in $\N_0$. Thus
+\[
+ \Ad T_s(\N_0)=\N_s,\qquad
+ \Ad M_0(r)(\N_s)=\N_{rs}\quad(s\ge0,\ r>0).
+\]
+The second identity uses covariance of $T_s$ and invariance of $\N_0$ under its modular group.
+
+\emph{Changing the base.}
+Return to labels in $E$. Write $A=a-c$ with $a,c\ge0$. By \eqref{eq:WL}, $Z_A=W_a^*L_c$ takes $X\ge A$ to $X-A$. Conjugating the preceding identities back by $Z_A^*$ proves \eqref{eq:GM} for $B\ge A$. For the ray in direction $f\ge0$ the resulting group $U_{A,f}(s)=Z_A^*T_sZ_A$ transports $A$ to $A+sf$ for $s\ge0$ and scales under $M_A(r)$ by $s\mapsto rs$. At $s=1$, modular covariance of the endpoint gives
+\begin{equation}\label{eq:relative}
+ M_{A+f}(r)M_A(r)^*=U_{A,f}(1-r)\qquad(r>0).
+\end{equation}
+This determines the group at every time by taking inverses. Thus it is independent of the decomposition of $A$ and transforms by conjugation under any unitary transporting both endpoints to another ordered pair.
+
+\emph{Translation of an upper cone.}
+Put $C=A-f$. The group element $U_{C,f}(1)$ takes $(C,A)$ to $(A,A+f)$, since applying it twice to $C$ implements the time $2$ transport to $C+2f$. It commutes with its own group, so \eqref{eq:relative} gives $U_{C,f}=U_{A,f}$. If $B\ge A$, $0\le s<1$ and $r=1-s$, the product $U_{A,f}(s)=M_A(r)M_C(r)^*$ acts by
+\[
+ B\ \longmapsto\ C+(B-C)/r\ \longmapsto\ B+sf .
+\]
+The intermediate label is at least $B$, so both steps use only ordered pairs. Iteration gives this translation on the upper cone for every $s\ge0$.
+
+\emph{Commutation and common translations.}
+Let $V=U_{A,f}(s)$ and $W=U_{A,g}(t)$ for $f,g\ge0$ and $s,t\ge0$. The products $VW$ and $WV$ both take $A$ to $A+sf+tg$. Thus $(WV)^*VW$ preserves $\A_A$ and fixes $\Omega$, so it commutes with $M_A(r)$. Conjugating replaces $s,t$ by $rs,rt$. Strong continuity as $r\downarrow0$ makes the unchanged commutator equal to $I$. Taking inverses gives commutation at all times.
+
+Now $U_{A,g}(1)$ transports $(A,A+f)$ to $(A+g,A+g+f)$. By commutation and \eqref{eq:relative}, $U_{A+g,f}=U_{A,f}$. Any two base cuts have a common upper bound, since $A'-A=p-q$ with $p,q\ge0$ implies $A+p=A'+q$. Hence the groups are independent of the base. Write them as $U_f(s)$. They translate every cut by $sf$ for positive times, and by inversion also for negative times.
+
+\emph{Additivity and incomparable cuts.}
+The commuting product $U_f(s)U_g(s)$ has the same scaling law and time $1$ endpoint as $U_{f+g}(s)$. Equation~\eqref{eq:relative} therefore identifies the groups. Likewise $U_{\alpha f}(s)=U_f(\alpha s)$ for $\alpha\ge0$. For $h=p-q$ define
+\[
+ U(h)=U_p(1)U_q(-1).
+\]
+If $h=p'-q'$, the equality $p+q'=p'+q$ and additivity on the cone give the same value. This defines an additive representation with $U(sh)=U_p(s)U_q(-s)$ and all properties in \eqref{eq:U}. Strong commutation of the generators follows from commutation of their groups.
+
+For arbitrary $A,B$, conjugate $\A_B=\Ad U(B-A)(\A_A)$ by $M_A(r)$. Equation~\eqref{eq:U} gives $\A_{A+r(B-A)}$ even when $A,B$ are incomparable. Finally any representation satisfying \eqref{eq:U} must obey $M_{A+h}(r)M_A(r)^*=U((1-r)h)$ for every $h\in E$. Taking $r=2$ proves uniqueness.
+\end{proof}
+
+\section{Energy bounds and null translations}
+
+Consider either of the pointwise ordered spaces
+\[
+ \FF=C_c^\infty(\R^d,\R)\oplus\R\one,\qquad
+ C_b=C_b(\R^d,\R),\qquad d\ge1 ,
+\]
+where $\one$ is the constant function of value one. Write $P=G_{\one}$ and let $E_P$ denote its spectral measure.
+
+\begin{corollary}[Energy bound and common core]\label{cor:energy}
+Under the equivalent conditions of Theorem~\ref{thm:main} on either space,
+\[
+ |G_f|\le\norm{f}_\infty P,\qquad
+ \norm{(U(f)-I)\xi}\le \norm{f}_\infty\norm{P\xi}
+ \quad(\xi\in\Dom P).
+\]
+The order bound is in the sense of forms. The representation $U$ is strongly continuous for the uniform norm. The operators $K_A,G_f$ have a common invariant core $\DD$ on which
+\begin{equation}\label{eq:comm}
+ K_A=\overline{(K_0-G_A)|_{\DD}},\qquad
+ [K_0,G_f]=-\ii G_f,\quad [G_f,G_g]=0,\quad [K_A,K_B]=\ii G_{B-A},
+\end{equation}
+where each commutator identity holds on $\DD$.
+\end{corollary}
+
+\begin{proof}
+The generators of $s\mapsto U(s(\norm{f}_\infty\one\pm f))$ are nonnegative. In the joint spectral calculus for $P,G_f$ this gives $\norm{f}_\infty p\pm g\ge0$ almost everywhere for their spectral variables $p,g$. The bounds follow from $|g|\le\norm{f}_\infty p$ and $|e^{\ii g}-1|\le|g|$. Density of $\Dom P$ and unitarity yield strong continuity.
+
+Take
+\[
+ \DD=\bigcup_{m=1}^\infty
+ \left(E_P([0,m])\HH\ \cap\ \bigcap_{j=1}^\infty\Dom K_0^j\right).
+\]
+Write $D(v)=e^{\ii vK_0}$. From \eqref{eq:U} we have $D(v)PD(v)^*=e^vP$. Thus $D(v)$ moves the band $[0,m]$ into $[0,e^{-v}m]$. Averaging a vector of bounded spectral support for $P$ against a smooth compactly supported approximate identity in $v$ gives $K_0$-smooth vectors still in a bounded band. This proves density. Invariance under $D(v)$ follows, and differentiating in a fixed larger band near zero gives invariance under $K_0$.
+
+Every $G_f$ is bounded on each band and preserves it, as does $U(f)$. For $\xi\in\DD$,
+\[
+ D(v)U(f)\xi=U(e^vf)D(v)\xi,\qquad
+ D(v)G_f\xi=e^vG_fD(v)\xi .
+\]
+On a compact $v$-interval the right sides are smooth by bounded functional calculus on one larger band. Thus both $U(f)$ and $G_f$ preserve $\DD$. Modular covariance gives $K_A=U(A)K_0U(-A)$, so $\DD$ is contained in its domain and is invariant under $K_A$ and its group. A dense group-invariant subspace in the domain of a self-adjoint generator is a core. Indeed a vector orthogonal to either range $(K\pm\ii I)\DD$ would have bounded matrix coefficients against $e^{\ii vK}\DD$ solving $y'=\pm y$, forcing them to vanish. This applies to all the groups here.
+
+Finally $M_A(e^v)=U((1-e^v)A)D(v)$. Differentiation at zero on $\DD$ yields $K_A=K_0-G_A$ there and hence the closure formula. The second smooth identity gives $[K_0,G_f]=-\ii G_f$. The groups commute, so $[G_f,G_g]=0$ on $\DD$. Expanding $[K_0-G_A,K_0-G_B]$ gives $\ii G_{B-A}$.
+\end{proof}
+
+\paragraph{A conditional implication for null cuts.}
+Rashkov distinguishes constant displacements \cite[Prop.~3.2]{R} from arbitrary bounded continuous profiles \cite[\S4.2, Hypothesis H5]{R}. Suppose the hypotheses of Theorem~\ref{thm:main}, including \eqref{eq:Ml}, hold on $C_b$, the algebras agree with $\A(L_\gamma)$ for the cuts in question, and the constant translations agree with the physical null translations $e^{\ii sP_u}$. Then for every $f\in C_b$ with $f\ge0$, the strongly continuous group $V_f(s)=U(sf)=e^{\ii sG_f}$ satisfies
+\[
+ G_f\Omega=0,\qquad 0\le G_f\le\norm{f}_\infty P_u,\qquad
+ \Ad V_f(s)(\A(L_\gamma))=\A(L_{\gamma+sf})\quad(s\ge0).
+\]
+These are the requirements of H5. For the identification $P=P_u$ it suffices that the physical group fix $\Omega$, have nonnegative generator, map $\A_0$ into itself for $s\ge0$, and take $\A_0$ onto $\A_{\one}$ at $s=1$. Borchers' theorem \cite{B} gives the scaling law at $0$, and \eqref{eq:relative} identifies the groups.
+
+The uniform closure of $\FF$ is $C_0(\R^d,\R)+\R\one$, which excludes, for example, $\sin y_1$. The result on $\FF$ alone therefore covers fewer profiles. Establishing the fixed-factor test for interacting theories remains an independent problem. The conditional implication leaves Open Problem~3 of \cite[\S13.3]{R} unresolved.
+
+\section{How much of the test is necessary?}
+
+\begin{corollary}[Uniformly positive tests]\label{cor:strict}
+On $\FF$ or $C_b$ it suffices to require \eqref{eq:Ml} for $\inf g>0$ and $\inf B>0$.
+\end{corollary}
+
+\begin{proof}
+Set $P_+=\{0\}\cup\{f:\inf f>0\}$. This cone generates the space by adding and subtracting a large constant. First fix any displacement $a$ and finitely many labels $X$. Choose a constant $h$ so large that $h$, $h'=h-a/(1-\lambda)$ and every $Y_X=(X+(1-\lambda)h)/\lambda$ are uniformly positive. The assumed test takes $Y_X$ to $X$ under $m_{-h}$ and to $X+a$ under $m_{-h'}$. Thus a single $m_{-h'}m_{-h}^*$ translates the entire finite list by $a$.
+
+If $\inf(B-A)>0$, apply this observation to $A,B,C=A+\lambda(B-A)$ with $a=-(A+B)/2$. The first two translated labels are $-(B-A)/2$ and $(B-A)/2$. The test now sends $B+a$ to $C+a$ about $A+a$. Pulling back by the common transport gives $\Ad m_A(\A_B)=\A_C$. In particular \eqref{eq:Ml} holds for $g,B\in P_+$, including a zero endpoint, since $g+B$ is uniformly positive unless both vanish. The latter case is modular invariance. Reverse isotony holds for this smaller cone, so Theorem~\ref{thm:main} applies.
+\end{proof}
+
+\paragraph{A strictly decreasing model.}
+Start with a proper negative half-sided modular inclusion $N\subsetneq M$ with common cyclic separating vector. Such examples arise from nontrivial standard pairs \cite[\S2]{K} by bosonic second quantization \cite[\S2.3]{MTW}. Let $V$ be its canonical translation group \cite[Thm.~2.1]{AZ}. Then $N_x=\Ad V(x)(M)$, $x\in\R$, is decreasing, $N_1=N$, and its modular dilation about $x$ sends $N_y$ to $N_{x+r(y-x)}$ by the scaling relation. The labels are injective. Equality at two distinct labels would translate to $N_0=N_b$ for $b>0$, and dilation by $1/b$ would give $M=N$.
+
+\paragraph{One center.}
+Set $\omega=2\pi/|\log\lambda|$, choose $0<\epsilon<(1+\omega^2)^{-1/2}$ and define
+\[
+ q(0)=0,\qquad q(x)=x\big(1+\epsilon\sin(\omega\log|x|)\big)\quad(x\ne0).
+\]
+The derivative away from zero is at least $1-\epsilon\sqrt{1+\omega^2}>0$, and $q$ is continuous at zero. Thus $\A_x=N_{q(x)}$ is decreasing on $\R$. Since $q(\lambda x)=\lambda q(x)$, every input passes the fixed-factor test about zero. Yet $q(r)\ne rq(1)$ for $r=e^{\pi/(2\omega)}$. Injectivity of the model excludes \eqref{eq:GM}.
+
+\newpage
+\paragraph{Directions tested separately.}
+Choose distinct transverse points $y_1,y_2,y_3$ and set
+\[
+ S(A)=\med\big(A(y_1),A(y_2),A(y_3)\big),\qquad \A_A=N_{S(A)} .
+\]
+The median is monotone and $S(tA)=tS(A)$ for all real $t$, including negative $t$ by reversal of the order statistics. Consequently every pair of labels on a common line through zero obeys the full affine law for all $r>0$. Choose nonnegative $B,g$ with respective triples $(1,1,0)$ and $(0,1,0)$, using sums of smooth bumps with pairwise disjoint supports. Then $S(B)=1$, $S(-g)=0$ and $S((B-g)/2)=0$. The modular action sends $\A_B$ to $N_{1/2}$, whereas the midpoint prescription requires $N_0$. Injectivity of the seed family shows that \eqref{eq:M} fails.
+
+\paragraph{Conclusion.}
+The two examples isolate the roles of moving centers and of independent directions. Together these data at one factor recover the continuous affine action and its compatible translations. For a concrete null-plane net the remaining task is to establish the algebra identities for deformed centers. Corollary~\ref{cor:strict} permits this verification on uniformly separated cuts.
+
+\input{Generator-III-references.tex}
+\end{document}

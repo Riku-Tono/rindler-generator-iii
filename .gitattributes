@@ -1,0 +1,6 @@
+# Preserve the exact release bytes on every checkout.
+* -text
+*.pdf binary
+*.woff2 binary
+paper/*.html linguist-generated=true
+build/katex/** linguist-vendored=true

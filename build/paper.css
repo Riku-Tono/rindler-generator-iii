@@ -1,0 +1,36 @@
+@page{size:A4;margin:0}
+:root{--ink:#152c3c;--navy:#153d58;--sea:#006565;--line:#aabfc1;--sans:"Noto Sans JP","Yu Gothic",Meiryo,sans-serif;--text:Cambria,"Yu Mincho","Noto Serif JP","MS Mincho",serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:white;font-family:var(--text);font-weight:500;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+nav{display:none}
+section{width:210mm;height:296.86mm;position:relative;break-after:page;padding:13mm 18.5mm 13mm}section:last-child{break-after:auto}
+header,footer{display:flex;align-items:baseline;justify-content:space-between;color:var(--navy);font:530 8.3pt/1.42 var(--sans);letter-spacing:.045em}
+header{border-bottom:1pt solid var(--sea);margin-bottom:5.2mm;padding-bottom:2.25mm}header b,footer b{font: bold 8.9pt Arial;letter-spacing:.155em}
+footer{position:absolute;bottom:11mm;left:18.5mm;right:18.5mm;border-top:.58pt solid var(--line);padding-top:2.3mm}
+main{font-size:12.02pt;line-height:1.77;line-break:strict;overflow-wrap:break-word;display:flow-root}
+main>:first-child{margin-top:0}main>:last-child{margin-bottom:0}
+h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.44;margin:.98em 0 .59em;color:var(--navy)}
+h1{font-size:1.7em;letter-spacing:.012em;line-height:1.42;margin-bottom:.1em}
+h1+p{font-size:1.075em;color:var(--sea);margin:.12em 0 .98em;font-family:Cambria,Georgia,serif}
+h2{font-size:1.48em}h3{font-size:1.143em;color:var(--sea);margin:1.14em 0 .36em}
+p{margin:.67em 0}a{color:#006568;text-decoration:none}.cite{color:#005f5d;font-family:Cambria,"Yu Mincho",serif}
+strong{font-family:var(--sans);font-weight:700;color:var(--navy);font-size:.975em}.theorem{font-weight:740;color:var(--sea)}
+blockquote{margin:.85em 0;background:#eaf4f2;border-left:2.2pt solid var(--sea);padding:.57em .97em}blockquote p{margin:.15em 0}
+.p16 main{font:normal 11.95pt/1.45 Cambria,"Yu Mincho",serif}.p16 main p:not(:nth-child(2)){padding-left:3.65em;position:relative;margin:.78em 0}.p16 main p strong{position:absolute;left:0;font:700 .95em Cambria}
+.katex{font-size:1.05em!important}.katex-display{margin:.75em 0!important;font-size:1.065em}.katex,.katex *{box-sizing:content-box}
+.p1 .eq,.p6 .eq{font-size:.98em}
+.p4 main,.p9 main,.p11 main,.p14 main,.p5 main{line-height:1.84}
+.p9 .katex-display,.p4 .katex-display,.p11 .katex-display{margin:1em 0!important}
+.p16 main p strong:target{background:#e3f3e9}.p1 .eq:nth-of-type(3){background:#f0f5f7;padding:.15em .3em}
+@media screen{
+body:not(.printing){background:#fafbf9}
+body:not(.printing) nav{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:4;background:#fafbf9fa;border-bottom:1px solid var(--line);padding:14px max(calc(50% - 24rem),5vw);font:600 14px/1.65 var(--sans);letter-spacing:.075em;color:var(--navy)}
+summary{cursor:pointer}details div{position:absolute;right:max(calc(50% - 24rem),5vw);max-width:90vw;padding:14px 22px;background:white;box-shadow:0 5px 20px #19364d26;max-height:80vh;overflow:auto}details a{display:block;padding:5px}
+body:not(.printing) section{width:auto;max-width:52rem;height:auto;margin:0 auto;break-after:auto;padding:0 1.45rem}
+body:not(.printing) section:first-of-type{padding-top:2.7rem}body:not(.printing) section:last-child{padding-bottom:4rem}
+body:not(.printing) header,body:not(.printing) footer{display:none}
+body:not(.printing) main{font-size:clamp(16px,2.45vw,18.5px);line-height:1.88;padding-bottom:.85em}
+body:not(.printing) .p16 main{font-size:17.5px;line-height:1.5}
+body:not(.printing) h2{margin-top:1.7em}body:not(.printing) h3{margin-top:1.2em}
+.eq{overflow:auto}.printing .eq{overflow:visible}body:not(.printing) .eq .katex-display{min-width:max-content;margin:.45em auto!important;padding:.1em .15em}a:hover{text-decoration:underline}
+[id]{scroll-margin-top:4.5rem}}
