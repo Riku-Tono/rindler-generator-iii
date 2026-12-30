@@ -7,7 +7,7 @@
   ],
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>For a decreasing family of von Neumann algebras with a common cyclic separating vector, a single dilation factor suffices to characterize geometric modular action. The midpoint condition tests nonnegative input labels about nonpositive centers. It implies the full affine law for all positive factors and all pairs of cuts, including incomparable cuts. The proof constructs translations by a strong limit of modular products. Whether the hypothesis holds in general interacting theories remains open. The archive contains the English and Japanese editions of the preprint, sources, offline Japanese HTML, and scripts to rebuild and check both editions.</p><p>Companion preprints · <a href=\"https://github.com/Riku-Tono/rindler-generator-i-ii\">Generator I &amp; II</a></p><p>Riku Tono licenses the English and Japanese papers, manuscript sources and original figures under CC BY 4.0. The original build, rendering and verification code is licensed under MIT. Third-party software and fonts retain their own licenses. <a href=\"https://github.com/Riku-Tono/rindler-generator-iii/blob/main/LICENSE.md\">License details</a></p>",
+  "description": "<p>For a decreasing family of von Neumann algebras with a common cyclic separating vector, a single dilation factor suffices to characterize geometric modular action. The midpoint condition tests nonnegative input labels about nonpositive centers. It implies the full affine law for all positive factors and all pairs of cuts, including incomparable cuts. The proof constructs translations by a strong limit of modular products. Whether the hypothesis holds in general interacting theories remains open. The archive contains the English and Japanese editions of the preprint, sources, offline Japanese HTML, and scripts to rebuild and check both editions.</p><p>Companion preprints · <a href=\"https://github.com/Riku-Tono/rindler-generator-i-ii\">Generator I &amp; II</a></p><p>Riku Tono licenses the English and Japanese papers, manuscript sources and original figures under CC BY 4.0. The original build, rendering and verification code is licensed under MIT. Third-party software and fonts retain their own licenses. The ZIP includes LICENSE.md and the full texts of both licenses in LICENSES/. <a href=\"https://github.com/Riku-Tono/rindler-generator-iii/blob/v1.0.3/LICENSE.md\">License details</a></p>",
   "keywords": [
     "modular theory",
     "von Neumann algebras",
@@ -17,5 +17,5 @@
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "v1.0.2"
+  "version": "v1.0.3"
 }

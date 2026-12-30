@@ -1,8 +1,8 @@
 # Generator III　中点条件からの幾何学的モジュラー作用の復元
 
-**Riku Tono** · プレプリント · v1.0.2
+**Riku Tono** · プレプリント · v1.0.3
 
-[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.2/rindler-generator-iii-v1.0.2.zip) · [再現手順](REPRODUCE.md) · [I・II の概要](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/README.ja.md)
+[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.3/rindler-generator-iii-v1.0.3.zip) · [再現手順](REPRODUCE.md) · [I・II の概要](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/README.ja.md)
 
 一つの切断を中心に、別の切断をちょうど中点まで運べるとする。この情報から、どの倍率でどの切断がどこへ移るかを決められるだろうか。
 
@@ -14,7 +14,7 @@
 | **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) |
 | **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) |
 
-**Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+**Zenodo（全バージョン）** · I・II [10.5281/zenodo.25808048](https://doi.org/10.5281/zenodo.25808048) · III [10.5281/zenodo.25808046](https://doi.org/10.5281/zenodo.25808046)
 
 **ライセンス** · 論文・原稿・著者作成の図 [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · 著者作成のコード [MIT](LICENSES/MIT.txt) · [適用範囲と第三者の権利表示](LICENSE.md)
 
@@ -53,7 +53,7 @@ $$
 
 ## 再現方法
 
-[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
+[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.3) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
 
 ```sh
 python verify.py

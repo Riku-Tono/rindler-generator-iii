@@ -2,12 +2,12 @@
 
 ## 1. Check the release / 配布ファイルの検証
 
-For v1.0.2, download `rindler-generator-iii-v1.0.2.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
+For v1.0.3, download `rindler-generator-iii-v1.0.3.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.3). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
 
 リリースの再現用 ZIP と同名の末尾に `.sha256` が付いたファイルをダウンロードし、ハッシュ値を照合してから展開する。展開後は `reproduce.py` があるディレクトリで作業する。閲覧だけなら `paper/` 内の PDF と日本語 HTML をそのまま開ける。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.2.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.3.zip
 ```
 
 ```sh
@@ -61,3 +61,9 @@ python verify.py --compare
 This compares the HTML byte for byte and the two PDFs page by page at 144 dpi. PDF metadata, including creation timestamps, can change on each run. Fonts, browser versions and TeX packages may change the layout on other systems. The reference build used Windows, Python 3.13, Tectonic 0.17, Pandoc 3.9.0.2, Node.js 24.24.0 and Chrome 159. The Japanese layout selects Cambria, Yu Mincho, Noto Sans JP and Yu Gothic where available.
 
 この任意の検証には PyMuPDF が必要。HTML はバイト単位、PDF は各ページを 144 dpi で描画した画像で比較する。PDF の作成日時などは毎回変わるため、PDF ファイル自体のハッシュ一致は求めない。フォント、ブラウザーや TeX パッケージの版が異なる環境では、同じ原稿でもレンダリングに差が出ることがある。
+
+## 4. Licenses / ライセンス
+
+[LICENSE.md](LICENSE.md) lists the terms for each type of file. The ZIP includes the full texts of [CC BY 4.0](LICENSES/CC-BY-4.0.txt) for the papers and [MIT](LICENSES/MIT.txt) for the original code. Running `python verify.py` also checks the integrity of these three files.
+
+ZIP には、論文に適用する CC BY 4.0 と著者作成のコードに適用する MIT の全文、および適用範囲を示す `LICENSE.md` を同梱しています。`python verify.py` でこの 3 ファイルも検証できます。

@@ -2,7 +2,7 @@
 
 Copyright © 2026 Riku Tono
 
-These terms cover the original work in this repository, including the material archived in [v1.0.2](https://doi.org/10.5281/zenodo.25808047).
+These terms cover the original work in v1.0.3 and the previous release [v1.0.2](https://doi.org/10.5281/zenodo.25808047).
 
 | Material / 対象 | License / ライセンス |
 | --- | --- |
@@ -13,7 +13,7 @@ These terms cover the original work in this repository, including the material a
 
 Riku Tono licenses the original paper content under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/). This covers the text and original figures in the PDF and HTML editions in `paper/`, the manuscripts in `Generator-III.tex` and `Generator-III-ja.md` and the original contributions to `Generator-III-references.tex` and `Generator-III.bib`.
 
-When sharing the papers or adaptations, credit Riku Tono, link to the license and indicate any changes. The [Zenodo record](https://doi.org/10.5281/zenodo.25808047) provides the title, author and version for citation.
+When sharing the papers or adaptations, credit Riku Tono, link to the license and indicate any changes. To cite this edition, select v1.0.3 in the [Zenodo version history](https://doi.org/10.5281/zenodo.25808046) and use its version DOI.
 
 日英の論文本文と著者作成の図には、PDF・HTML 版と原稿のいずれにも [クリエイティブ・コモンズ 表示 4.0 国際](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。再配布の際は著者名（Riku Tono）とライセンスへのリンクを示し、変更した場合はその旨を明記してください。
 

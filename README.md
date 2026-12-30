@@ -1,8 +1,8 @@
 # Generator III · Geometric Modular Action on Cut Families from a Single Dilation Factor
 
-**Riku Tono** · Preprint · v1.0.2
+**Riku Tono** · Preprint · v1.0.3
 
-[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.2/rindler-generator-iii-v1.0.2.zip) · [Build instructions](REPRODUCE.md) · [Overview of I & II](https://github.com/Riku-Tono/rindler-generator-i-ii)
+[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.3/rindler-generator-iii-v1.0.3.zip) · [Build instructions](REPRODUCE.md) · [Overview of I & II](https://github.com/Riku-Tono/rindler-generator-i-ii)
 
 How much modular flow determines the geometry of a family of cuts? Theorem 1 gives a midpoint criterion. The factor is fixed, while the center and input vary independently.
 
@@ -14,7 +14,7 @@ How much modular flow determines the geometry of a family of cuts? Theorem 1 giv
 | **Generator II** · Local dilations of the free scalar field | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) |
 | **Generator III** · Geometric Modular Action on Cut Families from a Single Dilation Factor | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) |
 
-**Zenodo** · I & II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+**Zenodo (all versions)** · I & II [10.5281/zenodo.25808048](https://doi.org/10.5281/zenodo.25808048) · III [10.5281/zenodo.25808046](https://doi.org/10.5281/zenodo.25808046)
 
 **Licenses** · Papers and original figures [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · Original code [MIT](LICENSES/MIT.txt) · [File coverage and third-party notices](LICENSE.md)
 
@@ -52,7 +52,7 @@ The affine transformation appears in [Casini, Testé and Torroba, Eq. (6.1)](htt
 
 ## Reproduce the paper
 
-Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2) and run the following in its top-level directory.
+Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.3) and run the following in its top-level directory.
 
 ```sh
 python verify.py
