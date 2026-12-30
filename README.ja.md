@@ -1,10 +1,20 @@
 # Generator III　中点条件からの幾何学的モジュラー作用の復元
 
-[English](README.md) · [日本語 PDF（16頁）](paper/Generator-III-ja.pdf) · [英語 PDF（10頁）](paper/Generator-III.pdf) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.1/rindler-generator-iii-v1.0.1.zip)
+**Riku Tono** · プレプリント · v1.0.2
 
-**Riku Tono** · プレプリント v1.0.1
+[English](README.md) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.2/rindler-generator-iii-v1.0.2.zip) · [再現手順](REPRODUCE.md) · [I・II の概要](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/README.ja.md)
 
 一つの切断を中心に、別の切断をちょうど中点まで運べるとする。この情報から、どの倍率でどの切断がどこへ移るかを決められるだろうか。
+
+## Generator 三部作
+
+| 論文 | 日本語 | English |
+| --- | --- | --- |
+| **Generator I**　リンドラー地平面上の共通ブーストとヌル並進 | [PDF · 8頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-I-ja.md) | [PDF · 8 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-I.md) |
+| **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) |
+| **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) |
+
+[Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I-ja.pdf) では共通ブーストとヌル並進の関係を調べ、[Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) では自由スカラー場の局所ダイレーションを構成した。III では、I で仮定した幾何学的モジュラー作用を一つの倍率から復元する。
 
 ## 定理 1　中点条件と幾何学的作用の同値性
 
@@ -39,7 +49,7 @@ $$
 
 ## 再現方法
 
-[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
+[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
 
 ```sh
 python verify.py

@@ -2,12 +2,12 @@
 
 ## 1. Check the release / 配布ファイルの検証
 
-For v1.0.1, download `rindler-generator-iii-v1.0.1.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
+For v1.0.2, download `rindler-generator-iii-v1.0.2.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
 
 リリースの再現用 ZIP と同名の末尾に `.sha256` が付いたファイルをダウンロードし、ハッシュ値を照合してから展開する。展開後は `reproduce.py` があるディレクトリで作業する。閲覧だけなら `paper/` 内の PDF と日本語 HTML をそのまま開ける。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.1.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.2.zip
 ```
 
 ```sh

@@ -1,0 +1,21 @@
+{
+  "title": "Generator III — Geometric Modular Action on Cut Families from a Single Dilation Factor",
+  "creators": [
+    {
+      "name": "Tono, Riku"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>For a decreasing family of von Neumann algebras with a common cyclic separating vector, a single dilation factor suffices to characterize geometric modular action. The midpoint condition tests nonnegative input labels about nonpositive centers. It implies the full affine law for all positive factors and all pairs of cuts, including incomparable cuts. The proof constructs translations by a strong limit of modular products. Whether the hypothesis holds in general interacting theories remains open. The archive contains the English and Japanese editions of the preprint, sources, offline Japanese HTML, and scripts to rebuild and check both editions.</p><p>Companion preprints · <a href=\"https://github.com/Riku-Tono/rindler-generator-i-ii\">Generator I &amp; II</a></p>",
+  "keywords": [
+    "modular theory",
+    "von Neumann algebras",
+    "geometric modular action",
+    "half-sided modular inclusions",
+    "null cuts"
+  ],
+  "access_right": "open",
+  "license": "notspecified",
+  "version": "v1.0.2"
+}

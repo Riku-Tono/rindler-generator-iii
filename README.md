@@ -1,10 +1,20 @@
 # Generator III · Geometric Modular Action on Cut Families from a Single Dilation Factor
 
-[日本語](README.ja.md) · [English paper, 10 pages](paper/Generator-III.pdf) · [日本語版 PDF, 16 pages](paper/Generator-III-ja.pdf) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.1/rindler-generator-iii-v1.0.1.zip)
+**Riku Tono** · Preprint · v1.0.2
 
-**Riku Tono** · Preprint · v1.0.1
+[日本語](README.ja.md) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.2/rindler-generator-iii-v1.0.2.zip) · [Build instructions](REPRODUCE.md) · [Overview of I & II](https://github.com/Riku-Tono/rindler-generator-i-ii)
 
 How much modular flow determines the geometry of a family of cuts? Theorem 1 gives a midpoint criterion. The factor is fixed, while the center and input vary independently.
+
+## The Generator trilogy
+
+| Paper | English | 日本語 |
+| --- | --- | --- |
+| **Generator I** · The common boost and null translations on a Rindler horizon | [PDF · 8 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-I.md) | [PDF · 8頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-I-ja.md) |
+| **Generator II** · Local dilations of the free scalar field | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) |
+| **Generator III** · Geometric Modular Action on Cut Families from a Single Dilation Factor | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) |
+
+[Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I.pdf) relates a common boost to null translations. [Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) constructs local dilations in the free scalar field. Generator III shows how to recover the geometric assumption in Generator I from a single dilation factor.
 
 ## The midpoint criterion
 
@@ -38,7 +48,7 @@ The affine transformation appears in [Casini, Testé and Torroba, Eq. (6.1)](htt
 
 ## Reproduce the paper
 
-Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1) and run the following in its top-level directory.
+Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.2) and run the following in its top-level directory.
 
 ```sh
 python verify.py
