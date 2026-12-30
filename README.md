@@ -1,8 +1,9 @@
 # Generator III · Geometric Modular Action on Cut Families from a Single Dilation Factor
 
-[日本語](README.ja.md) · [English paper, 10 pages](paper/Generator-III.pdf) · [日本語版 PDF, 16 pages](paper/Generator-III-ja.pdf) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.0/rindler-generator-iii-v1.0.0.zip)
+[日本語](README.ja.md) · [English paper, 10 pages](paper/Generator-III.pdf) · [日本語版 PDF, 16 pages](paper/Generator-III-ja.pdf) · [Reproduction ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.1/rindler-generator-iii-v1.0.1.zip)
 
-**Preprint · v1.0.0**  
+**Riku Tono** · Preprint · v1.0.1
+
 How much modular flow determines the geometry of a family of cuts? Theorem 1 gives a midpoint criterion. The factor is fixed, while the center and input vary independently.
 
 ## The midpoint criterion
@@ -37,7 +38,7 @@ The affine transformation appears in [Casini, Testé and Torroba, Eq. (6.1)](htt
 
 ## Reproduce the paper
 
-Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.0) and run the following in its top-level directory.
+Extract the [release ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1) and run the following in its top-level directory.
 
 ```sh
 python verify.py

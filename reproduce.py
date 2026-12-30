@@ -2,6 +2,7 @@
 """Build Generator III from the source files beside this script (Python 3.10+)."""
 
 import argparse
+from html import unescape
 import os
 from pathlib import Path
 import re
@@ -122,6 +123,18 @@ def japanese(work, tools):
         "--disable-extensions", "--disable-gpu", "--no-pdf-header-footer",
         "--run-all-compositor-stages-before-draw", "--virtual-time-budget=3500",
         "--print-to-pdf=" + str(pdf), (work / "print.html").as_uri(), cwd=work)
+    # Chromium prints the byline but omits the HTML author from PDF properties.
+    try:
+        import pymupdf
+    except ImportError:
+        print("Install PyMuPDF to include the Japanese PDF Author property.")
+    else:
+        meta = re.search(r'<meta name="author" content="([^"]+)">', html.read_text(encoding="utf-8"))
+        if not meta:
+            raise RuntimeError("Missing HTML author")
+        with pymupdf.open(pdf) as doc:
+            doc.set_metadata({**doc.metadata, "author": unescape(meta[1])})
+            doc.saveIncr()
     verify_pdf(pdf, 16)
     return [html, pdf]
 

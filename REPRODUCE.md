@@ -2,12 +2,12 @@
 
 ## 1. Check the release / 配布ファイルの検証
 
-For v1.0.0, download `rindler-generator-iii-v1.0.0.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.0). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
+For v1.0.1, download `rindler-generator-iii-v1.0.1.zip` and its companion `.zip.sha256` file from the [release](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1). Compare the archive digest with the companion file, then extract the ZIP. Use the folder containing `reproduce.py` as the working directory. The files in `paper/` can be read immediately.
 
 リリースの再現用 ZIP と同名の末尾に `.sha256` が付いたファイルをダウンロードし、ハッシュ値を照合してから展開する。展開後は `reproduce.py` があるディレクトリで作業する。閲覧だけなら `paper/` 内の PDF と日本語 HTML をそのまま開ける。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.0.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\rindler-generator-iii-v1.0.1.zip
 ```
 
 ```sh
@@ -19,6 +19,14 @@ Python 3.10+ is sufficient for this step. It validates the SHA-256 manifest, the
 この検証は Python 3.10 以上の標準ライブラリで動く。ファイルごとの SHA-256、式番号の数、文献記号を確認し、式 (3)、(8)、(13) のラベル変換と §8 の中央値の反例を有理数で追試する。中央値の例では実際の像が 1/2、要求される像が 0 となる。作用素の強収束や正性などの証明は本文 §§3–6 にある。
 
 ## 2. Build / 組版
+
+Both title pages credit **Riku Tono**. To include the author in the Japanese PDF properties as well, install PyMuPDF before building. Without it the visible author line is unchanged.
+
+日英ともに表題下に **Riku Tono** と記載される。日本語 PDF の文書情報にも著者名を入れるには、組版前に PyMuPDF をインストールする。
+
+```sh
+python -m pip install PyMuPDF
+```
 
 | Output / 出力 | Tools / 使用ツール | Command / コマンド |
 | --- | --- | --- |

@@ -11,7 +11,8 @@ main{font-size:12.02pt;line-height:1.77;line-break:strict;overflow-wrap:break-wo
 main>:first-child{margin-top:0}main>:last-child{margin-bottom:0}
 h1,h2,h3{font-family:var(--sans);font-weight:700;line-height:1.44;margin:.98em 0 .59em;color:var(--navy)}
 h1{font-size:1.7em;letter-spacing:.012em;line-height:1.42;margin-bottom:.1em}
-h1+p{font-size:1.075em;color:var(--sea);margin:.12em 0 .98em;font-family:Cambria,Georgia,serif}
+h1+p{font-size:1.075em;color:var(--sea);margin:.12em 0 .25em;font-family:Cambria,Georgia,serif}
+.author{font:normal 1.16em/1.35 Cambria,Georgia,serif;color:var(--navy);margin:.25em 0 .85em}
 h2{font-size:1.48em}h3{font-size:1.143em;color:var(--sea);margin:1.14em 0 .36em}
 p{margin:.67em 0}a{color:#006568;text-decoration:none}.cite{color:#005f5d;font-family:Cambria,"Yu Mincho",serif}
 strong{font-family:var(--sans);font-weight:700;color:var(--navy);font-size:.975em}.theorem{font-weight:740;color:var(--sea)}

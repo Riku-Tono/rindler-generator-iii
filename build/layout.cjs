@@ -18,6 +18,8 @@ function check(condition, message) {
 }
 check(katex.version === "0.16.22", "KaTeX version mismatch");
 let src = read("source.html");
+const author = src.match(/<p class="author">([^<"]+)<\/p>/);
+check(author, "Missing author byline");
 check(!src.includes("$") && !src.includes("<ol"), "Unexpected Markdown parsing");
 
 let equations = 0;
@@ -72,6 +74,7 @@ const nav = '<nav><b>GENERATOR III</b><details><summary>目次</summary><div>' +
 // The print layout waits for fonts and shrinks each page only when needed.
 const auto='<script>document.querySelector("nav").addEventListener("click",e=>{if(e.target.closest("a"))document.querySelector("details").open=false});window.addEventListener("load",async()=>{await document.fonts.ready;for(const s of document.querySelectorAll("section")){let m=s.querySelector("main"),f=s.querySelector("footer");if(f.offsetHeight===0)continue;let size=Number.parseFloat(getComputedStyle(m).fontSize);const bad=()=>m.getBoundingClientRect().bottom>f.getBoundingClientRect().top-17||m.scrollWidth>m.clientWidth+1;while(bad()&&size>12.25){size-=0.08;m.style.fontSize=size+"px";}}});</script>';
 const out = '<!doctype html><html lang="ja"><head><meta charset="utf-8">' +
+  '<meta name="author" content="' + author[1].trim() + '">' +
   '<meta name="viewport" content="width=device-width, initial-scale=1">' +
   '<title>Generator III　中点条件からの幾何学的モジュラー作用の復元</title><style>' +
   css + '</style></head><body>' + nav + article + auto + '</body></html>';

@@ -35,6 +35,12 @@ def check_sources():
     tex, refs, bib, ja = [(ROOT / f).read_text(encoding="utf-8") for f in (
         "Generator-III.tex", "Generator-III-references.tex",
         "Generator-III.bib", "Generator-III-ja.md")]
+    author = "Riku Tono"
+    html = (ROOT / "paper" / "Generator-III-ja.html").read_text(encoding="utf-8")
+    require(r"\newcommand{\paperauthor}{" + author + "}" in tex
+            and f'<p class="author">{author}</p>' in ja
+            and f'<meta name="author" content="{author}">' in html,
+            "Author mismatch between the manuscripts and HTML")
     keys = set(re.findall(r"\\cite(?:\[[^\]]+\])?\{([^}]+)\}", tex))
     require(len(keys) == 13 and
             keys == set(re.findall(r"\\bibitem\[[^\]]+\]\{([^}]+)\}", refs)) ==
@@ -87,6 +93,10 @@ def compare():
         with pymupdf.open(ROOT / "paper" / filename) as expected, \
                 pymupdf.open(ROOT / "dist" / filename) as actual:
             require(len(actual) == len(expected) == count, f"Page count: {filename}")
+            for doc in (actual, expected):
+                require(doc[0].search_for("Riku Tono"), f"Missing byline: {filename}")
+            require(expected.metadata["author"] == "Riku Tono",
+                    f"Missing author in published PDF properties: {filename}")
             for i, (p, q) in enumerate(zip(expected, actual), 1):
                 require(p.rect == q.rect and
                         p.get_pixmap(dpi=144).samples == q.get_pixmap(dpi=144).samples,

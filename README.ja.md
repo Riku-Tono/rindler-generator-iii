@@ -1,8 +1,9 @@
 # Generator III　中点条件からの幾何学的モジュラー作用の復元
 
-[English](README.md) · [日本語 PDF（16頁）](paper/Generator-III-ja.pdf) · [英語 PDF（10頁）](paper/Generator-III.pdf) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.0/rindler-generator-iii-v1.0.0.zip)
+[English](README.md) · [日本語 PDF（16頁）](paper/Generator-III-ja.pdf) · [英語 PDF（10頁）](paper/Generator-III.pdf) · [再現用 ZIP](https://github.com/Riku-Tono/rindler-generator-iii/releases/download/v1.0.1/rindler-generator-iii-v1.0.1.zip)
 
-**プレプリント v1.0.0**  
+**Riku Tono** · プレプリント v1.0.1
+
 一つの切断を中心に、別の切断をちょうど中点まで運べるとする。この情報から、どの倍率でどの切断がどこへ移るかを決められるだろうか。
 
 ## 定理 1　中点条件と幾何学的作用の同値性
@@ -38,7 +39,7 @@ $$
 
 ## 再現方法
 
-[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.0) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
+[配布版](https://github.com/Riku-Tono/rindler-generator-iii/releases/tag/v1.0.1) の ZIP を展開し、再現スクリプトのあるディレクトリで次の順に実行する。
 
 ```sh
 python verify.py
