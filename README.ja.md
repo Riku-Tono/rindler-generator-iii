@@ -16,6 +16,8 @@
 
 **Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
 
+**ライセンス** · 論文・原稿・著者作成の図 [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · 著者作成のコード [MIT](LICENSES/MIT.txt) · [適用範囲と第三者の権利表示](LICENSE.md)
+
 [Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I-ja.pdf) では共通ブーストとヌル並進の関係を調べ、[Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) では自由スカラー場の局所ダイレーションを構成した。III では、I で仮定した幾何学的モジュラー作用を一つの倍率から復元する。
 
 ## 定理 1　中点条件と幾何学的作用の同値性

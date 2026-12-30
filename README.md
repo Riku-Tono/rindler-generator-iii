@@ -16,6 +16,8 @@ How much modular flow determines the geometry of a family of cuts? Theorem 1 giv
 
 **Zenodo** · I & II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
 
+**Licenses** · Papers and original figures [CC BY 4.0](LICENSES/CC-BY-4.0.txt) · Original code [MIT](LICENSES/MIT.txt) · [File coverage and third-party notices](LICENSE.md)
+
 [Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I.pdf) relates a common boost to null translations. [Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) constructs local dilations in the free scalar field. Generator III shows how to recover the geometric assumption in Generator I from a single dilation factor.
 
 ## The midpoint criterion
