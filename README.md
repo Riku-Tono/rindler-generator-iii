@@ -14,6 +14,8 @@ How much modular flow determines the geometry of a family of cuts? Theorem 1 giv
 | **Generator II** · Local dilations of the free scalar field | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) |
 | **Generator III** · Geometric Modular Action on Cut Families from a Single Dilation Factor | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) |
 
+**Zenodo** · I & II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+
 [Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I.pdf) relates a common boost to null translations. [Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) constructs local dilations in the free scalar field. Generator III shows how to recover the geometric assumption in Generator I from a single dilation factor.
 
 ## The midpoint criterion

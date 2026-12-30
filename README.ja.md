@@ -14,6 +14,8 @@
 | **Generator II**　自由スカラー場の局所ダイレーション | [PDF · 7頁](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) · [原稿](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II-ja.md) | [PDF · 7 pages](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II.pdf) · [Source](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/src/Generator-II.md) |
 | **Generator III**　中点条件からの幾何学的モジュラー作用の復元 | [PDF · 16頁](paper/Generator-III-ja.pdf) · [原稿](Generator-III-ja.md) | [PDF · 10 pages](paper/Generator-III.pdf) · [Source](Generator-III.tex) |
 
+**Zenodo** · I・II [10.5281/zenodo.25808049](https://doi.org/10.5281/zenodo.25808049) · III [10.5281/zenodo.25808047](https://doi.org/10.5281/zenodo.25808047)
+
 [Generator I](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-I-ja.pdf) では共通ブーストとヌル並進の関係を調べ、[Generator II](https://github.com/Riku-Tono/rindler-generator-i-ii/blob/main/paper/Generator-II-ja.pdf) では自由スカラー場の局所ダイレーションを構成した。III では、I で仮定した幾何学的モジュラー作用を一つの倍率から復元する。
 
 ## 定理 1　中点条件と幾何学的作用の同値性
